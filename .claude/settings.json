@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(pip install fastapi uvicorn)",
+      "Bash(find /mnt/d/fast-api-course -name \"main.py\" 2>/dev/null)",
+      "Read(//mnt/d/**)"
+    ]
+  }
+}
